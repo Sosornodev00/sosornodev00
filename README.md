@@ -11,6 +11,7 @@
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [energy-consumption-platform](https://github.com/sosornodev00/energy-consumption-platform) | Data platform for messy energy readings: idempotent batch, PII encryption, least-privilege roles, stream alerts and 91 tests on synthetic data | Python · PostgreSQL · Redpanda · Docker · Terraform |
 | [flights-lakehouse-pipeline](https://github.com/sosornodev00/flights-lakehouse-pipeline) | Medallion pipeline (bronze → silver → gold) with a data-quality gate, tests and CI on 67k real air routes | Python · SQL · DuckDB · GitHub Actions |
 | [n8n-data-quality-bot](https://github.com/sosornodev00/n8n-data-quality-bot) | n8n workflow that validates data daily and emails an HTML report when rules fail; tested rules engine | n8n · JavaScript · Node test runner |
 | [flight-delays-analysis](https://github.com/sosornodev00/flight-delays-analysis) | What drives departure delays: non-parametric tests and logistic regression on 328k flights | Python · statsmodels · SciPy |
